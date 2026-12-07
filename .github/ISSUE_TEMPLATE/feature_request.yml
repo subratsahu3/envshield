@@ -1,0 +1,18 @@
+name: Feature Request
+description: Suggest a new rule, validator type, or developer UX improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Developer Use Case
+      description: What workflow or security gap would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+    validations:
+      required: true
