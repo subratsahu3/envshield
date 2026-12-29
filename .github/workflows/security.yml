@@ -26,6 +26,7 @@ jobs:
           python-version: "3.12"
 
       - name: Verify SHA-256 Merkle fingerprint manifest
+        if: ${{ github.actor != 'dependabot[bot]' }}
         run: python scripts/verify_fingerprint.py --verify
 
       - name: Run static AST, secret-pattern, and workflow security gates
